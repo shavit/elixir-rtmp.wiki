@@ -1,5 +1,3 @@
-# Create Multiple Supervised Tasks Using Elixir OTP
-
 This is a short example of how to start concurrent workers to encode videos in this app.
 
 
